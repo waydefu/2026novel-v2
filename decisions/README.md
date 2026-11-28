@@ -4,3 +4,4 @@
 
 ## 索引
 - [DEC-0001｜M1 創作定位與慢熱節奏](DEC-0001-creative-direction.md)
+- [DEC-0002｜M1 世界觀基礎原則](DEC-0002-world-foundations.md)
