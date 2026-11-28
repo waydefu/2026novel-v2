@@ -1,0 +1,97 @@
+[
+  {
+    "name": "type:research",
+    "color": "1D76DB",
+    "description": "研究、資料查證與方法評估"
+  },
+  {
+    "name": "type:proposal",
+    "color": "1D76DB",
+    "description": "提案或待決策方案"
+  },
+  {
+    "name": "type:writing",
+    "color": "1D76DB",
+    "description": "新正文創作"
+  },
+  {
+    "name": "type:revision",
+    "color": "1D76DB",
+    "description": "修稿與調整"
+  },
+  {
+    "name": "type:audit",
+    "color": "1D76DB",
+    "description": "獨立審查或稽核"
+  },
+  {
+    "name": "scope:character",
+    "color": "5319E7",
+    "description": "人物與關係"
+  },
+  {
+    "name": "scope:world",
+    "color": "5319E7",
+    "description": "世界觀與時間線"
+  },
+  {
+    "name": "scope:plot",
+    "color": "5319E7",
+    "description": "劇情、大綱與場景"
+  },
+  {
+    "name": "scope:manuscript",
+    "color": "5319E7",
+    "description": "小說正文"
+  },
+  {
+    "name": "scope:governance",
+    "color": "5319E7",
+    "description": "治理與工作流"
+  },
+  {
+    "name": "scope:tools",
+    "color": "5319E7",
+    "description": "檢索、工具及自動化"
+  },
+  {
+    "name": "status:research",
+    "color": "FBCA04",
+    "description": "需要研究"
+  },
+  {
+    "name": "status:review",
+    "color": "FBCA04",
+    "description": "等待獨立審查"
+  },
+  {
+    "name": "status:decision",
+    "color": "FBCA04",
+    "description": "等待作者決策"
+  },
+  {
+    "name": "status:blocked",
+    "color": "B60205",
+    "description": "有明確阻塞"
+  },
+  {
+    "name": "priority:p0",
+    "color": "B60205",
+    "description": "緊急：阻斷工作或危害資料完整性"
+  },
+  {
+    "name": "priority:p1",
+    "color": "D93F0B",
+    "description": "高：關鍵依賴或明顯品質風險"
+  },
+  {
+    "name": "priority:p2",
+    "color": "0E8A16",
+    "description": "一般：預設優先級"
+  },
+  {
+    "name": "priority:p3",
+    "color": "C5DEF5",
+    "description": "低：改善與非急迫工作"
+  }
+]
