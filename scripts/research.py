@@ -56,6 +56,8 @@ def check(db):
             if group == "backlog":
                 expect(row["status"] == "pending" and "path" not in row and "evidence" not in row,
                        f"{rid}: pending entry must have no available path")
+                expect(f"| {rid} | {row['title']} | pending |" in entrance,
+                       f"{rid}: missing or stale pending README row")
                 continue
             expect(bool(ID.fullmatch(rid)) and row["status"] == "available", f"{rid}: invalid ID/status")
             payload = {}
@@ -78,6 +80,9 @@ def check(db):
             if len(payload) != 2:
                 continue
             card, evidence = payload["path"], payload["evidence"]
+            expected_row = (f"| {row['title']} | [{rid}]({row['path'].removeprefix('research/')}) "
+                            f"| [來源]({row['evidence'].removeprefix('research/')}) |")
+            expect(expected_row in entrance, f"{rid}: missing or stale available README row")
             expect(f"- ID：{rid}\n" in card and f"- ID：{rid}-E\n" in evidence, f"{rid}: metadata ID mismatch")
             expect(all("## " + section in card for section in SECTIONS), f"{rid}: missing section")
             card_name, ev_name = Path(row["path"]).name, Path(row["evidence"]).name
