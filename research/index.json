@@ -1,0 +1,206 @@
+{
+  "version": 1,
+  "modules": [
+    {
+      "id": "RES-PSY-001",
+      "title": "大五人格與人格發展",
+      "path": "research/cards/personality.md",
+      "evidence": "research/evidence/personality.md",
+      "status": "available",
+      "tags": [
+        "personality",
+        "traits",
+        "人格",
+        "大五",
+        "MBTI",
+        "性格",
+        "人物卡"
+      ]
+    },
+    {
+      "id": "RES-PSY-002",
+      "title": "CAPS 情境反應",
+      "path": "research/cards/caps.md",
+      "evidence": "research/evidence/caps.md",
+      "status": "available",
+      "tags": [
+        "caps",
+        "situation",
+        "reaction",
+        "情境",
+        "反應",
+        "行為",
+        "觸發",
+        "對話"
+      ]
+    },
+    {
+      "id": "RES-PSY-003",
+      "title": "價值排序與動機",
+      "path": "research/cards/values-motivation.md",
+      "evidence": "research/evidence/values-motivation.md",
+      "status": "available",
+      "tags": [
+        "values",
+        "motivation",
+        "sdt",
+        "價值",
+        "動機",
+        "責任",
+        "衝突",
+        "選擇",
+        "目標"
+      ]
+    },
+    {
+      "id": "RES-REL-001",
+      "title": "關係中的信任、依附與求援",
+      "path": "research/cards/attachment.md",
+      "evidence": "research/evidence/attachment.md",
+      "status": "available",
+      "tags": [
+        "attachment",
+        "trust",
+        "relationship",
+        "依附",
+        "信任",
+        "關係",
+        "親情",
+        "友情",
+        "求援"
+      ]
+    },
+    {
+      "id": "RES-EXP-001",
+      "title": "情緒調節與表情內外差異",
+      "path": "research/cards/emotion-regulation.md",
+      "evidence": "research/evidence/emotion-regulation.md",
+      "status": "available",
+      "tags": [
+        "emotion",
+        "regulation",
+        "情緒",
+        "壓抑",
+        "掩飾",
+        "調節",
+        "冷漠",
+        "表達"
+      ]
+    },
+    {
+      "id": "RES-EXP-002",
+      "title": "FACS / AU 面部動作與非語言線索",
+      "path": "research/cards/facs-au.md",
+      "evidence": "research/evidence/facs-au.md",
+      "status": "available",
+      "tags": [
+        "facs",
+        "au",
+        "face",
+        "expression",
+        "表情",
+        "微表情",
+        "面部",
+        "肢體",
+        "視線"
+      ]
+    },
+    {
+      "id": "RES-DEV-001",
+      "title": "幼年認知、自我調節與喪親變化",
+      "path": "research/cards/child-development.md",
+      "evidence": "research/evidence/child-development.md",
+      "status": "available",
+      "tags": [
+        "child",
+        "development",
+        "grief",
+        "age",
+        "幼年",
+        "兒童",
+        "成長",
+        "喪親",
+        "失去",
+        "家變",
+        "年齡"
+      ]
+    },
+    {
+      "id": "RES-NAR-001",
+      "title": "敘事聚焦與多視角知識邊界",
+      "path": "research/cards/focalization.md",
+      "evidence": "research/evidence/focalization.md",
+      "status": "available",
+      "tags": [
+        "pov",
+        "focalization",
+        "narrative",
+        "視角",
+        "敘事",
+        "群像",
+        "資訊",
+        "知識邊界",
+        "伏筆"
+      ]
+    }
+  ],
+  "backlog": [
+    {
+      "id": "RES-BACKLOG-HISTORY",
+      "title": "歷史、社會制度與繼承",
+      "status": "pending",
+      "tags": [
+        "history",
+        "inheritance",
+        "nobility",
+        "歷史",
+        "繼承",
+        "貴族",
+        "制度",
+        "爵位"
+      ]
+    },
+    {
+      "id": "RES-BACKLOG-COMBAT",
+      "title": "劍術與戰鬥",
+      "status": "pending",
+      "tags": [
+        "combat",
+        "sword",
+        "warfare",
+        "劍術",
+        "戰鬥",
+        "武器",
+        "傷勢"
+      ]
+    },
+    {
+      "id": "RES-BACKLOG-WORLD",
+      "title": "世界建構與文化",
+      "status": "pending",
+      "tags": [
+        "worldbuilding",
+        "economy",
+        "religion",
+        "世界建構",
+        "經濟",
+        "文化",
+        "宗教",
+        "魔法"
+      ]
+    },
+    {
+      "id": "RES-BACKLOG-NARRATIVE",
+      "title": "節奏、伏筆、對話與群像結構深化",
+      "status": "pending",
+      "tags": [
+        "pacing",
+        "foreshadowing",
+        "節奏",
+        "伏筆設計",
+        "對話設計",
+        "群像結構"
+      ]
+    }
+  ]
+}

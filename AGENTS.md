@@ -13,3 +13,4 @@
 - 文件權責、正式設定、版本：[governance/files.md](governance/files.md)
 - 檢索、上下文、額度：[governance/context.md](governance/context.md)
 - Issue、標籤、驗收：[governance/issues.md](governance/issues.md)
+- 研究與人物/情境/表情/敘事參考（有需求才讀）：[governance/research.md](governance/research.md)、[research/README.md](research/README.md)
