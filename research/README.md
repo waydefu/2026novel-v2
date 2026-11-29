@@ -22,7 +22,14 @@
 | 敘事聚焦與多視角知識邊界 | [RES-NAR-001](cards/focalization.md) | [來源](evidence/focalization.md) |
 
 ## 待研究
-歷史/制度、劍術/戰鬥、世界建構，以及敘事節奏/伏筆/群像深化：在 index.json 標 pending。不提供未查證的應用規則。
+以下在 index.json 標 pending，不提供未查證的應用規則。
+
+| ID | 領域 | 狀態 |
+|---|---|---|
+| RES-BACKLOG-HISTORY | 歷史、社會制度與繼承 | pending |
+| RES-BACKLOG-COMBAT | 劍術與戰鬥 | pending |
+| RES-BACKLOG-WORLD | 世界建構與文化 | pending |
+| RES-BACKLOG-NARRATIVE | 節奏、伏筆、對話與群像結構深化 | pending |
 
 ## 選配本地檢索
 `python3 scripts/research.py route 人格` 或 `python3 scripts/research.py route AU 幼年`（Python 3.9+，在 repo 根目錄執行，詞項為精確標籤或完整 ID，不是語意搜尋）。無 Python 直接用上表；資料庫不依賴付費 API 或外部服務。
