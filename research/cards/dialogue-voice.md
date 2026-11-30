@@ -1,7 +1,7 @@
 # RES-NAR-002｜角色語言區分：個人語型、語用與情境變化
 
 - ID：RES-NAR-002
-- 狀態：研究資料候選（待 PR 獨立審查及作者核准；非 canon）
+- 狀態：研究資料（已於 PR #57 經獨立審查及作者核准合併；非 canon）
 - 負責角色：研究
 - 來源/依賴：[來源與限制](../evidence/dialogue-voice.md)、[研究治理](../../governance/research.md)
 
