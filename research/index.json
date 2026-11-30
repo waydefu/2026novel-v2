@@ -142,6 +142,28 @@
         "知識邊界",
         "伏筆"
       ]
+    },
+    {
+      "id": "RES-NAR-002",
+      "title": "角色語言區分：個人語型、語用與情境變化",
+      "path": "research/cards/dialogue-voice.md",
+      "evidence": "research/evidence/dialogue-voice.md",
+      "status": "available",
+      "tags": [
+        "dialogue",
+        "voice",
+        "idiolect",
+        "register",
+        "pragmatics",
+        "politeness",
+        "語氣",
+        "口吻",
+        "稱呼",
+        "語型",
+        "語用",
+        "角色語言",
+        "對話區分"
+      ]
     }
   ],
   "backlog": [
