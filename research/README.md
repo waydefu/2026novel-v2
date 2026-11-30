@@ -20,6 +20,7 @@
 | FACS / AU 面部動作與非語言線索 | [RES-EXP-002](cards/facs-au.md) | [來源](evidence/facs-au.md) |
 | 幼年認知、自我調節與喪親變化 | [RES-DEV-001](cards/child-development.md) | [來源](evidence/child-development.md) |
 | 敘事聚焦與多視角知識邊界 | [RES-NAR-001](cards/focalization.md) | [來源](evidence/focalization.md) |
+| 角色語言區分：個人語型、語用與情境變化 | [RES-NAR-002](cards/dialogue-voice.md) | [來源](evidence/dialogue-voice.md) |
 
 ## 待研究
 以下在 index.json 標 pending，不提供未查證的應用規則。
