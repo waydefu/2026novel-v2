@@ -1,7 +1,7 @@
 # PLAN-CHAR-R2-E｜生活群像、角色獨立性與合成演練
 
 - ID：PLAN-CHAR-R2-E
-- 狀態：P／非 canon；待獨立稽核（REV-0001 修訂後須重審）。
+- 狀態：P／非 canon；PR #11 已合併，REV-0002 §9 對 1ff4ec2 裁決 PASS；#59 後續措辭修正已合併。候選仍待作者選擇；有效獨立盲測未完成（見 handoff）。
 - 負責角色：主控代作初稿；人物代理依 REV-0001 修訂（同模型家族子代理，非獨立稽核）
 - 任務：Issue #10；基準 main `4d5a6e832d8e8196b940dfa02f2761c501a5f007`；修訂基於 head `2b010d6`。
 - 依據：[第一輪群像](../ensemble-and-growth.md)、[男主](protagonist.md)、[姊姊](sister.md)、[青梅](childhood-friend.md)、[表演](performance.md)、DEC-0001/0003/0004、DEC-0005（已於 PR #58 合併）。測試不構成事件。三人並非全部主要角色（DEC-0005「人物範圍」），本檔群像只涵蓋目前三人。

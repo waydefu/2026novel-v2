@@ -1,0 +1,24 @@
+name: Research integrity
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  research-integrity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Check research index, sources and routing
+        run: python3 scripts/research.py check
+      - name: Check Python syntax
+        run: python3 -m py_compile scripts/research.py scripts/sync-labels.py
