@@ -1,9 +1,9 @@
 # PLAN-CHAR-R2-001｜第二輪人物創意設計
 
 - ID：PLAN-CHAR-R2-001
-- 狀態：草案／非 canon；已依獨立稽核 REV-0001 修訂，待重審受影響範圍與作者選擇。
+- 狀態：候選提案已合併／非 canon；REV-0002 §9 最終 PASS（審查版本 1ff4ec2）；#59 小修正已合併；候選待作者選擇，有效盲測未完成。
 - 負責角色：主控（初稿，本輪無獨立子 Agent，未進行多人討論）；人物代理（REV-0001 修訂，同模型家族子代理，非獨立稽核）
-- 任務：[Issue #10](https://github.com/waydefu/2026novel-v2/issues/10)、[Draft PR #11](https://github.com/waydefu/2026novel-v2/pull/11)
+- 任務：[Issue #10](https://github.com/waydefu/2026novel-v2/issues/10)、[已合併 PR #11](https://github.com/waydefu/2026novel-v2/pull/11)
 - 基準：main `4d5a6e832d8e8196b940dfa02f2761c501a5f007`
 - 依據：[第一輪入口](../README.md)、[DEC-0001](../../../decisions/DEC-0001-creative-direction.md)、[DEC-0002](../../../decisions/DEC-0002-world-foundations.md)、[DEC-0003](../../../decisions/DEC-0003-protagonist-family-arc.md)、[DEC-0004](../../../decisions/DEC-0004-character-foundations.md)、[研究庫](../../../research/README.md)。
 
@@ -15,7 +15,7 @@
 | R2-C | [青梅](childhood-friend.md) | C1–C3、日常習慣 C-H1～H3、失聯期方向 C-L1～L3、重逢邊界 |
 | R2-D | [語言與表演](performance.md) | 語型基線與變化規則、變故前後、無標籤測試、兩模式、AU 限制 |
 | R2-E | [生活群像](ensemble.md) | 兩種日常安排、9 組合成推演、取捨 |
-| R2-F | [自檢及交接](handoff.md) | 六席交付狀態、REV-0001 修正對應、待決 |
+| R2-F | [自檢及交接](handoff.md) | 六席交付狀態、稽核修正對應、現況及待決 |
 
 ID 體例：本入口為 PLAN-CHAR-R2-001，子文件為 PLAN-CHAR-R2-A～F，表中 R2-A～F 同時是工作包代號；R2-F 指交接文件，與稽核發現編號 F-01～F-10 無關。既有 ID 不改名（governance/files.md），體例是否統一待主控決定。
 
@@ -29,4 +29,4 @@ A1 理解事物構造＋A2 自然探索（次要）；B1 審美及創作（B3 �
 ## 生效與範圍
 #5、#7、#9 已合併；第一輪文件裡的「待合併」描述為當時版本的歷史紀錄，本輪依其已合併方向使用，並不將第一輪提案直接升格為 canon。未核准的姓名、年齡、種族、外貌、能力、制度、實際事件、感情線與敘事方式均保持未知。前五十章不進大世界主線，不寫正文或正式台詞。
 
-本輪未真正啟動六個子 Agent；主控完成 A–E 草案及自檢。其後獨立稽核 REV-0001（reviews/）裁決 PASS（附條件），人物代理依其 F-01～F-10 修訂，對應表見 [handoff](handoff.md)；修訂範圍須重審。REV-0002 重審 PASS（附條件），人物代理再依 N-01～N-06 修訂。作者早前三項口頭意圖已由主控另立 DEC-0005，作者並親自修訂 §一、§二 措辭（已於 PR #58 合併），合併前引用時一律註明未生效；DEC-0005 亦記載主角、姊姊、青梅並非全部主要角色，之後另有角色另行決策；不自行改寫 DEC。PR 不自行合併。
+本輪未真正啟動六個子 Agent；主控完成 A–E 草案及自檢。其後獨立稽核 REV-0001（reviews/）裁決 PASS（附條件），人物代理依其 F-01～F-10 修訂，對應表見 [handoff](handoff.md)；其後 REV-0002 重審 PASS（附條件），人物代理再依 N-01～N-06 修訂；§8 複核後，§9 對 1ff4ec2 最終裁決 PASS。作者早前三項口頭意圖已由主控另立 DEC-0005，作者並親自修訂 §一、§二 措辭（已於 PR #58 合併），合併前引用時一律註明未生效；DEC-0005 亦記載主角、姊姊、青梅並非全部主要角色，之後另有角色另行決策；不自行改寫 DEC。PR #57、#58 已先合併，#11 於 2026-11-30 合併；#59 隨後修正 P-01、P-02 等措辭。P-03 待作者決定男主回應後同步；F-07 ID 維持原名。合併紀錄明示作者接受有效盲測未完成的風險，並非盲測通過。其餘候選不因合併而生效，後續選擇見 #16；測試見 #28、#50 及 handoff。

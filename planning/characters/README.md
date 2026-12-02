@@ -6,6 +6,10 @@
 - 任務：[Issue #8](https://github.com/waydefu/2026novel-v2/issues/8)
 - 基準：main `9c9fb5da28c5749325fc2f51357448fa2bf35742`；[DEC-0001](../../decisions/DEC-0001-creative-direction.md)、[DEC-0003](../../decisions/DEC-0003-protagonist-family-arc.md) 為已合併的方向；[DEC-0004](https://github.com/waydefu/2026novel-v2/blob/74e1a63e96a651032965d81a12900b01536b35db/decisions/DEC-0004-character-foundations.md)（PR #5，口頭確認方向，書面待合併）及[研究庫](https://github.com/waydefu/2026novel-v2/blob/f42f07ee1783fd409ae387e6e4e337aac3912e8e/research/README.md)（PR #7，候選方法，待合併）為固定版本的條件依賴。
 
+## 現況（歷史提案不變）
+
+PR #5、#7、#9 均已合併，第一輪交付已結案。上方固定版本及文末的待合併描述是當時基準紀錄，不是現行阻塞。現行作者方向另見已合併 [DEC-0005](../../decisions/DEC-0005-round2-oral-intents.md)，第二輪候選見 [round2](round2/README.md)。第一輪提案仍非 canon，不自動核准候選。
+
 ## 用途與導覽
 
 本輪只完成可供比較、推演及審查的人物規劃，不建立正式人物卡、不寫正文、不新增固定事件或舊版設定。先讀本頁，依任務選用最小文件；須遵守 [文件治理](../../governance/files.md)。
