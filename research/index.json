@@ -164,6 +164,62 @@
         "角色語言",
         "對話區分"
       ]
+    },
+    {
+      "id": "RES-ACG-001",
+      "title": "日本 ACG 屬性定義與辨識",
+      "path": "research/cards/acg-attributes.md",
+      "evidence": "research/evidence/acg-attributes.md",
+      "status": "available",
+      "tags": [
+        "acg",
+        "萌屬性",
+        "傲嬌",
+        "冷嬌",
+        "病嬌",
+        "清冷",
+        "無口",
+        "三無",
+        "御姐",
+        "小惡魔",
+        "腹黑",
+        "天然呆",
+        "元氣",
+        "害羞",
+        "慢熱",
+        "慵懶",
+        "坦率",
+        "好勝",
+        "優等生",
+        "孤狼",
+        "溫柔",
+        "治癒系",
+        "反差萌",
+        "素直冷嬌",
+        "完美主義",
+        "原則型",
+        "好奇探究",
+        "微病嬌",
+        "人見知り"
+      ]
+    },
+    {
+      "id": "RES-ACG-002",
+      "title": "日本 ACG 屬性融合、情境及群像",
+      "path": "research/cards/acg-fusion.md",
+      "evidence": "research/evidence/acg-fusion.md",
+      "status": "available",
+      "tags": [
+        "acg-fusion",
+        "屬性融合",
+        "人物差異化",
+        "人格反差",
+        "核心女角",
+        "角色重疊",
+        "人格成長",
+        "群像互動",
+        "自然對話"
+      ]
     }
   ],
   "backlog": [

@@ -108,6 +108,9 @@ def check(db):
         (["視角", "信任"], {"RES-NAR-001", "RES-REL-001"}, set(), []),
         (["RES-EXP-001"], {"RES-EXP-001"}, set(), []),
         (["RES-NAR-002"], {"RES-NAR-002"}, set(), []),
+        (["傲嬌", "三無"], {"RES-ACG-001"}, set(), []),
+        (["屬性融合", "情境"], {"RES-ACG-002", "RES-PSY-002"}, set(), []),
+        (["ACG", "核心女角", "???acg"], {"RES-ACG-001", "RES-ACG-002"}, set(), ["???acg"]),
         (["劍術"], set(), {"RES-BACKLOG-COMBAT"}, []),
         (["人格", "繼承", "???unknown"], {"RES-PSY-001"}, {"RES-BACKLOG-HISTORY"}, ["???unknown"]),
     ]
