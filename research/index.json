@@ -164,6 +164,23 @@
         "角色語言",
         "對話區分"
       ]
+    },
+    {
+      "id": "RES-NAR-003",
+      "title": "小說文筆診斷、作者文風與編輯審查",
+      "path": "research/cards/fiction-prose-craft.md",
+      "evidence": "research/evidence/fiction-prose-craft.md",
+      "status": "available",
+      "tags": [
+        "fiction-prose-craft",
+        "文筆",
+        "文風",
+        "修稿",
+        "模板化",
+        "作者文風",
+        "文風偏移",
+        "逐句審查"
+      ]
     }
   ],
   "backlog": [
