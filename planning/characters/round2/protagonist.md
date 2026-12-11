@@ -1,7 +1,7 @@
 # PLAN-CHAR-R2-A｜男主｜好奇、自由與不合時宜的幽默
 
 - ID：PLAN-CHAR-R2-A
-- 狀態：P／人物創意候選，非 canon；#62 修訂待獨立審查及作者選擇
+- 狀態：P／非 canon；PR #11 已合併，REV-0002 §9 對 1ff4ec2 裁決 PASS；#59 後續措辭修正已合併。候選仍待作者選擇。#62 本次修訂待重審；舊裁決不涵蓋本次變更。PR #63 的 dbaa68a 合成台詞盲測報告為 12/12（[原題與判讀](https://github.com/waydefu/2026novel-v2/pull/63#issuecomment-7626460328)），非修訂後或正文驗收；原三題規格盲測仍未完成（見 handoff）。
 - 本次人格深化：[DEC-0006](../../../decisions/DEC-0006-protagonist-personality.md)（本分支待合併，U）；人格核心、價值取捨及心理防禦統一見 [PLAN-CHAR-001](../protagonist.md)。本檔只詳述生活候選。
 - 負責角色：主控代作初稿；人物代理依 REV-0001 修訂（同模型家族子代理，非獨立稽核）
 - 任務：Issue #10；基準 main `4d5a6e832d8e8196b940dfa02f2761c501a5f007`；修訂基於 head `2b010d6`
