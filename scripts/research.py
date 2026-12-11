@@ -108,6 +108,8 @@ def check(db):
         (["視角", "信任"], {"RES-NAR-001", "RES-REL-001"}, set(), []),
         (["RES-EXP-001"], {"RES-EXP-001"}, set(), []),
         (["RES-NAR-002"], {"RES-NAR-002"}, set(), []),
+        (["fiction-prose-craft"], {"RES-NAR-003"}, set(), []),
+        (["文風", "視角"], {"RES-NAR-003", "RES-NAR-001"}, set(), []),
         (["劍術"], set(), {"RES-BACKLOG-COMBAT"}, []),
         (["人格", "繼承", "???unknown"], {"RES-PSY-001"}, {"RES-BACKLOG-HISTORY"}, ["???unknown"]),
     ]
