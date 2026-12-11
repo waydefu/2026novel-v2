@@ -1,7 +1,7 @@
 # PLAN-CHAR-R2-D｜語言、肢體與表情辨識度
 
 - ID：PLAN-CHAR-R2-D
-- 狀態：P／非 canon；REV-0002 PASS（附條件）後依 N-01～N-06 再修訂，修訂範圍待重審
+- 狀態：P／非 canon；PR #11 已合併，REV-0002 §9 對 1ff4ec2 裁決 PASS；#59 後續措辭修正已合併。候選仍待作者選擇；有效獨立盲測未完成（見 handoff）。
 - 負責角色：主控代作初稿；人物代理依 REV-0001、REV-0002 修訂（同模型家族子代理，非獨立稽核）
 - 任務：Issue #10；基準 main `4d5a6e832d8e8196b940dfa02f2761c501a5f007`；修訂基於 head `2b010d6`（F 項）、`30241e9`（N 項）
 - 依據：[本輪入口](README.md)、[建模](../modeling-v1.md)、DEC-0003 §三、DEC-0004 §一～§三、DEC-0005 §一～§二（作者修訂版，已於 PR #58 合併）、[情緒調節](../../../research/cards/emotion-regulation.md)、[AU](../../../research/cards/facs-au.md)、[幼年發展](../../../research/cards/child-development.md)；RES-NAR-002 角色語言區分（`research/cards/dialogue-voice.md`，已於 PR #57 合併，本檔僅取其「創作轉化」段的專案建議）。不確立敘事人稱、文化、禮制、口癖、聲線或正式台詞。
